@@ -65,7 +65,3 @@ git clone https://github.com/fkccoding/meow-push-skill.git ~/.codex/skills/meow-
 └── references/
     └── api.md
 ```
-
-## 许可证
-
-本仓库暂未附加开源许可证。
