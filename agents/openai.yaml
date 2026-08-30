@@ -1,0 +1,4 @@
+interface:
+  display_name: "MeoW 消息推送"
+  short_description: "调用 MeoW API 发送文本或 HTML 推送消息"
+  default_prompt: "使用 $meow-push 向指定昵称发送一条 MeoW 推送消息。"
